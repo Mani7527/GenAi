@@ -1,4 +1,5 @@
 import os
+import time
 from dotenv import load_dotenv
 from google import genai
 
@@ -12,11 +13,11 @@ if not API_KEY:
         "GEMINI_API_KEY is missing. Add your key to the .env file."
     )
 
-GEMINI_MODEL    = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL    = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 # Cross-Encoder scores are not probabilities.
 # Tune this after testing with your own questions.
-MIN_RERANK_SCORE = 0.0
+MIN_RERANK_SCORE = -10.0
 
 client = genai.Client(api_key=API_KEY)
 
@@ -54,12 +55,23 @@ QUESTION:
 ANSWER:
 """
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt
-    )
-    answer = getattr(response, "text", None)
-    return answer.strip() if answer else "No text response was returned."
+    # Retry up to 4 times on 503/429 (server busy / rate limit)
+    for attempt in range(4):
+        try:
+            response = client.models.generate_content(
+                model=GEMINI_MODEL,
+                contents=prompt
+            )
+            answer = getattr(response, "text", None)
+            return answer.strip() if answer else "No text response was returned."
+        except Exception as e:
+            err = str(e)
+            if ("503" in err or "429" in err) and attempt < 3:
+                wait = 2 ** attempt          # 1s, 2s, 4s
+                print(f"  [Server busy, retrying in {wait}s…]")
+                time.sleep(wait)
+            else:
+                raise
 
 
 if __name__ == "__main__":
