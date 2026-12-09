@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# ChromaDB vector store (regenerate via retrieve.py or load.py)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
