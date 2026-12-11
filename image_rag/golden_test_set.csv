@@ -1,0 +1,11 @@
+id,question,reference_answer,expected_page,expected_keyword,should_refuse
+1,"What are the three types of Machine Learning shown in the infographic and how does each learn?","The three types of Machine Learning are Supervised Learning (learns from labeled data), Unsupervised Learning (finds patterns in data), and Reinforcement Learning (learns by trial and error).",10,"trial and error",false
+2,"According to the infographics, what are the four reasons why AI is important?","AI is important because it saves time, improves accuracy, helps in innovation, and solves big problems.",8,"Improves Accuracy",false
+3,"What three layers make up the Neural Network Structure in Deep Learning?","The Neural Network Structure consists of an Input Layer, Hidden Layers, and an Output Layer.",12,"Neural Network Structure",false
+4,"How are AI and ML used in Finance, Agriculture, and Entertainment according to the visual guide?","Finance uses AI and ML for Fraud Detection, Agriculture uses them for Crop Monitoring, and Entertainment uses them for Netflix Recommendations.",14,"Crop Monitoring",false
+5,"What quote about humans and AI appears in the Future of AI infographic?","AI won't replace humans, but humans who use AI will replace those who don't.",15,"replace those who don't",false
+6,"What are the three steps of the simplified machine learning workflow and what does result quality depend on?","The three steps are Collect examples, Find patterns, and Make a prediction. The quality of the result depends on the data, the model, the task, and how carefully the system is tested.",4,"Collect examples",false
+7,"For which four areas does the booklet say it is especially important to verify AI claims with reliable sources?","The booklet advises verifying important claims with reliable sources especially for health, safety, money, and school assignments.",6,"health, safety, money",false
+8,"What is the scaled dot-product self-attention formula in Transformers?","REFUSE: Not mentioned in the document.",0,"",true
+9,"What is the monthly subscription price of ChatGPT Plus according to the document?","REFUSE: Not mentioned in the document.",0,"",true
+10,"Which Python version and GPU hardware are required to train neural networks according to this booklet?","REFUSE: Not mentioned in the document.",0,"",true

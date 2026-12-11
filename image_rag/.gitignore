@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+chroma_db/
+chroma_db_baseline/
+data/page_images/
+artifacts/vision_ocr

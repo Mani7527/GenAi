@@ -1,0 +1,194 @@
+[
+  {
+    "chunk_id": "p01_c01",
+    "page_number": 1,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "DATA + LEARNING = AI INTRODUCTION TO ARTIFICIAL INTELLIGENCE A visual beginner's guide to how AI works, where it is used, and how to use it responsibly. What you will learn - What artificial intelligence means - How machine learning finds patterns - Everyday examples of AI - Benefits, limitations, and responsible use",
+    "sentence_count": 2,
+    "char_len": 318
+  },
+  {
+    "chunk_id": "p02_c01",
+    "page_number": 2,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "AI & Machine Learning - Visual Guide Introduction to Artificial Intelligence AI, ML, and the Future of Technology AI 1. What is Artificial Intelligence? Artificial Intelligence (AI) is the ability of machines to think, learn, and make decisions like humans. Examples: - ChatGPT answering your questions - Self-driving cars - Smart assistants (Siri, Alexa) 3. What is Deep Learning? Deep Learning (DL) is a subset of ML that uses many layers of neural networks to solve complex problems like image and speech recognition. - Face Recognition - Voice Assistants Input Layer Hidden Output 5.",
+    "sentence_count": 7,
+    "char_len": 587
+  },
+  {
+    "chunk_id": "p02_c02",
+    "page_number": 2,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Applications of AI & ML AI and ML are used in many fields: Healthcare (Disease Detection) Finance (Fraud Detection) (Personalized Learning) Transport (Self-Driving Cars) E-commerce (Product Suggestions) Entertainment (Netflix Recommendations) Agriculture (Crop Monitoring) Smart Homes (Smart Devices) 2. What is Machine Learning? Machine Learning (ML) is a part of AI where computers learn from data and improve their performance over time without being explicitly programmed. - Spam Email Detection - Movie Recommendations - Handwriting Recognition 4.",
+    "sentence_count": 4,
+    "char_len": 552
+  },
+  {
+    "chunk_id": "p02_c03",
+    "page_number": 2,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Key Concepts Data The raw information. Model A trained algorithm. 6. The Future of AI AI is going to make our lives easier, safer, and more efficient. From smarter cities to personalized healthcare, the possibilities are endless! tAl won't replace humans, but humans who use AI will replace those who don't.\" Smarter Tech... A Brighter Future! ML Prediction Training Teaching the model using data. The final output.",
+    "sentence_count": 9,
+    "char_len": 415
+  },
+  {
+    "chunk_id": "p02_c04",
+    "page_number": 2,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Quick Revision - AI = Smart Machines - ML = Learn from Data - DL = Many Layers - Key Steps: Data -> Train -> Predict Used in Healthcare, Finance, and more! - Try Yourself! 1. What is the difference between AI and MIL 3. How doeS ML Work - Give one example of Deep Learning. A visual summary of AI, machine learning, deep learning, key concepts, and real-world applications. Use it alongside the explanations in this booklet.",
+    "sentence_count": 7,
+    "char_len": 424
+  },
+  {
+    "chunk_id": "p03_c01",
+    "page_number": 3,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "1. What is Artificial Intelligence? Artificial Intelligence (AI) is a field of computer science that builds systems able to perform tasks that usually require human-like abilities. These tasks can include understanding language, recognizing images, finding patterns, making recommendations, and helping solve problems. AI does not think exactly like a person. It processes information using methods designed by people. Some AI systems follow carefully written rules; others learn patterns from examples. DATA + LEARNING = AI Illustration: AI svstems combine data. mathematical methods. and computina to produce useful outputs.",
+    "sentence_count": 10,
+    "char_len": 626
+  },
+  {
+    "chunk_id": "p03_c02",
+    "page_number": 3,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Simple example: A photo app may identify objects in a picture. It has learned visual patterns from many examples, then uses those patterns to make a prediction about a new image.",
+    "sentence_count": 2,
+    "char_len": 178
+  },
+  {
+    "chunk_id": "p04_c01",
+    "page_number": 4,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "2. How Does Machine Learning Work? Machine learning is one approach used in AI. Instead of writing every possible rule by hand, developers provide examples and a learning method. The system adjusts its internal settings to recognize patterns in those examples. Collect examples Find patterns Make a prediction A simplified machine-learning workflow A simplified learning process Step 1 - Collect examples: Gather relevant data, such as pictures, text, or past measurements. Step 2 - Find patterns: A learning algorithm examines the examples and adjusts its model. Step 3 - Make a prediction: The trained model processes new information and produces an output.",
+    "sentence_count": 8,
+    "char_len": 659
+  },
+  {
+    "chunk_id": "p04_c02",
+    "page_number": 4,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "People evaluate whether that output is useful and accurate. The quality of the result depends on the data, the model, the task, and how carefully the system is tested.",
+    "sentence_count": 2,
+    "char_len": 167
+  },
+  {
+    "chunk_id": "p05_c01",
+    "page_number": 5,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "3. AI in Everyday Life You may already use AI-powered features without noticing. AI can help people work with information, but it should support human judgement rather than replace it in every situation. Education Personalized practice Healthcare Support for image analysis Transport Route suggestions Daily life Search and recommendations Examples of AI applications Education: Learning tools can explain a topic in different ways, generate practice questions, or help students review their work. Healthcare: Carefully validated systems can assist trained professionals with tasks such as analyzing medical images. They do not replace a clinician's judgement.",
+    "sentence_count": 6,
+    "char_len": 660
+  },
+  {
+    "chunk_id": "p05_c02",
+    "page_number": 5,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Transport: Navigation tools can estimate routes and suggest alternatives using traffic information. Daily life: Search engines, spam filters, translation tools, and recommendation systems use AI-related techniques.",
+    "sentence_count": 2,
+    "char_len": 214
+  },
+  {
+    "chunk_id": "p06_c01",
+    "page_number": 6,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "4. Benefits and Limitations Potential benefits - Can process large amounts of information quickly. - Can automate repetitive tasks. - Can help people discover patterns and generate ideas. - Can make digital tools more accessible through translation, speech, and text assistance. Important limitations - AI can produce incorrect or made-up information. - Results can reflect bias in the data or design. - Some systems do not explain clearly how they reached an answer.",
+    "sentence_count": 8,
+    "char_len": 467
+  },
+  {
+    "chunk_id": "p06_c02",
+    "page_number": 6,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "- Private or sensitive information should not be shared carelessly. - High-stakes decisions need appropriate human oversight. A useful habit: verify important claims with reliable sources, especially for health, safety, money, and school assignments. 5. Using AI Responsibly Use AI as a helper, not as an unquestioned authority. Give clear instructions, check the output, protect personal information, and be honest when AI assistance is used in school or work. If an answer matters, look for evidence beyond the AI response. Try this: Ask an AI tool to explain a science concept in simple language. Then compare its explanation with your textbook and write down one point that matches and one point you want to verify.",
+    "sentence_count": 9,
+    "char_len": 719
+  },
+  {
+    "chunk_id": "p07_c01",
+    "page_number": 7,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "6. Quick Revision Artificial Intelligence: A field that creates computer systems for tasks such as language, recognition, prediction, and decision support. Machine Learning: An AI approach in which a model learns patterns from examples. Model: The learned system that takes input and produces an output. Training data: Examples used to teach or adjust a model. Prediction: An output generated by a model for new input. Check your understanding 1. What does AI stand for? 2.",
+    "sentence_count": 9,
+    "char_len": 473
+  },
+  {
+    "chunk_id": "p07_c02",
+    "page_number": 7,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "How is machine learning different from writing every rule by hand? 3. Name two everyday uses of AI. 4. Why should important AI-generated information be checked? 5. What does responsible use of AI involve? Suggested answers: 1. Artificial Intelligence. 2. It learns patterns from examples. 3. Examples include spam filtering and navigation.",
+    "sentence_count": 13,
+    "char_len": 339
+  },
+  {
+    "chunk_id": "p07_c03",
+    "page_number": 7,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "4. AI can make mistakes or reflect bias. 5. Verify outputs, protect privacy, and use human judgement. Keep learning: start with Python basics, then explore data, algorithms, and simple machine-learning projects.",
+    "sentence_count": 5,
+    "char_len": 211
+  },
+  {
+    "chunk_id": "p08_c01",
+    "page_number": 8,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Introduction to Artificial Intelligence Smarter Technology, A Brighter Future! What is Artificial Intelligence? Artificial Intelligence (AI) is the ability of machines to think, learn and make decisions like humans. Examples: ChatGPT answering your questions - Self-driving cars - Smart assistants (Siri, Alexa) Why is AI Important? Saves Time Improves Accuracy Helps in Innovation AI is not just about machines, it's about creating a smarter world!\" Solves Big Problems",
+    "sentence_count": 5,
+    "char_len": 470
+  },
+  {
+    "chunk_id": "p09_c01",
+    "page_number": 9,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Artificial Intelligence: meaning, examples, and why it matters",
+    "sentence_count": 1,
+    "char_len": 62
+  },
+  {
+    "chunk_id": "p10_c01",
+    "page_number": 10,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "What is Machine Learning? Machine Learning (ML) is a part of AI where computers learn from data and improve their performance over time without being explicitly programmed. How Does It Work? - > Data Find Patterns Examples of ML: Spam Email Detection - Movie Recommendations Handwriting Recognition Types of Machine Learning Supervised Learning Learn from labeled data Unsupervised Find patterns in data Make Predictions Reinforcemen Learn by trial and error",
+    "sentence_count": 4,
+    "char_len": 458
+  },
+  {
+    "chunk_id": "p11_c01",
+    "page_number": 11,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Machine Learning: data, patterns, predictions, and learning types",
+    "sentence_count": 1,
+    "char_len": 65
+  },
+  {
+    "chunk_id": "p12_c01",
+    "page_number": 12,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "What is Deep Learning? Deep Learning (DL) is a subset of Machine Learning that uses many layers of neural networks to solve complex problems like image and speech recognition. Neural Network Structure Input Hidden Layer Layers Output Examples of Deep Learning: Face Recognition Voice Assistants Self-Driving Cars Key Takeaway: Deep Learning helps machines learn complex tasks like humans!",
+    "sentence_count": 3,
+    "char_len": 388
+  },
+  {
+    "chunk_id": "p13_c01",
+    "page_number": 13,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Deep Learning: neural networks and examples",
+    "sentence_count": 1,
+    "char_len": 43
+  },
+  {
+    "chunk_id": "p14_c01",
+    "page_number": 14,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "Applications of AI & ML AI and ML are used in many fields: Healthcare (Disease Detection) Finance (Fraud Detection) Education (Personalized Learning) E-commerce (Product Suggestions) Entertainment (Netflix Recommendations) Agriculture (Crop Monitoring) Smart Homes (Smart Devices) From healthcare to entertainment, AI: . sunbaual Applications of AI and Machine Learning across different fields",
+    "sentence_count": 2,
+    "char_len": 393
+  },
+  {
+    "chunk_id": "p15_c01",
+    "page_number": 15,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "text": "The Future of AI AI is going to make our lives easier, safer, and more efficient. From self-driving cars to personalized healthcare, the possibilities are endless! 'AI won't replace humans, but humans who use AI will replace those who don't.\" Quick Revision AI: Smart machines ML: Learn from data DL: Many layers Key Steps: Data -> Train -> Predict Used in Healthcare, Finance, and more! The future of AI, quick revision, and practice questions Try Yourself! 1. What is the difference between AI and ML? 2. Give one example of Deel Learning. 3. How does ML help in daily life",
+    "sentence_count": 10,
+    "char_len": 575
+  }
+]

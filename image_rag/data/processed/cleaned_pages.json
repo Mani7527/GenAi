@@ -1,0 +1,92 @@
+[
+  {
+    "page_number": 1,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_01.png",
+    "text": "DATA + LEARNING = AI\nINTRODUCTION TO\nARTIFICIAL INTELLIGENCE\nA visual beginner's guide to how AI works, where it is used, and how to use it\nresponsibly.\nWhat you will learn\n- What artificial intelligence means\n- How machine learning finds patterns\n- Everyday examples of AI\n- Benefits, limitations, and responsible use"
+  },
+  {
+    "page_number": 2,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_02.png",
+    "text": "AI & Machine Learning - Visual Guide\nIntroduction to\nArtificial Intelligence\nAI, ML, and the Future of Technology\nAI\n1. What is Artificial Intelligence?\nArtificial Intelligence (AI) is the ability\nof machines to think, learn, and make\ndecisions like humans.\nExamples:\n- ChatGPT answering your questions\n- Self-driving cars\n- Smart assistants (Siri, Alexa)\n3. What is Deep Learning?\nDeep Learning (DL) is a subset of ML\nthat uses many layers of neural networks\nto solve complex problems like\nimage and speech recognition.\n- Face Recognition\n- Voice Assistants\nInput\nLayer\nHidden\nOutput\n5. Applications of AI & ML\nAI and ML are used in many fields:\nHealthcare\n(Disease Detection)\nFinance\n(Fraud Detection)\n(Personalized Learning)\nTransport\n(Self-Driving Cars)\nE-commerce\n(Product Suggestions)\nEntertainment\n(Netflix Recommendations)\nAgriculture\n(Crop Monitoring)\nSmart Homes\n(Smart Devices)\n2. What is Machine Learning?\nMachine Learning (ML) is a part of AI\nwhere computers learn from data and\nimprove their performance over time\nwithout being explicitly programmed.\n- Spam Email Detection\n- Movie Recommendations\n- Handwriting Recognition\n4. Key Concepts\nData\nThe raw\ninformation.\nModel\nA trained\nalgorithm.\n6. The Future of AI\nAI is going to make our lives easier, safer,\nand more efficient. From smarter cities\nto personalized healthcare, the possibilities\nare endless!\ntAl won't replace humans,\nbut humans who use AI\nwill replace those who don't.\"\nSmarter Tech...\nA Brighter Future!\nML\nPrediction\nTraining\nTeaching the\nmodel using data.\nThe final\noutput.\nQuick Revision\n- AI = Smart Machines\n- ML = Learn from Data\n- DL = Many Layers\n- Key Steps: Data -> Train ->\nPredict\nUsed in Healthcare,\nFinance, and more!\n- Try Yourself!\n1. What is the difference between\nAI and MIL\n3. How doeS ML Work\n- Give one example of Deep Learning.\nA visual summary of AI, machine learning, deep learning, key concepts, and real-world applications. Use it alongside the\nexplanations in this booklet."
+  },
+  {
+    "page_number": 3,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_03.png",
+    "text": "1. What is Artificial Intelligence?\nArtificial Intelligence (AI) is a field of computer science that builds systems able to perform tasks that\nusually require human-like abilities. These tasks can include understanding language, recognizing\nimages, finding patterns, making recommendations, and helping solve problems.\nAI does not think exactly like a person. It processes information using methods designed by people.\nSome AI systems follow carefully written rules; others learn patterns from examples.\nDATA + LEARNING = AI\nIllustration: AI svstems combine data. mathematical methods. and computina to produce useful outputs.\nSimple example: A photo app may identify objects in a picture. It has learned visual patterns from\nmany examples, then uses those patterns to make a prediction about a new image."
+  },
+  {
+    "page_number": 4,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_04.png",
+    "text": "2. How Does Machine Learning Work?\nMachine learning is one approach used in AI. Instead of writing every possible rule by hand,\ndevelopers provide examples and a learning method. The system adjusts its internal settings to\nrecognize patterns in those examples.\nCollect\nexamples\nFind\npatterns\nMake a\nprediction\nA simplified machine-learning workflow\nA simplified learning process\nStep 1 - Collect examples: Gather relevant data, such as pictures, text, or past measurements.\nStep 2 - Find patterns: A learning algorithm examines the examples and adjusts its model.\nStep 3 - Make a prediction: The trained model processes new information and produces an\noutput. People evaluate whether that output is useful and accurate.\nThe quality of the result depends on the data, the model, the task, and how carefully the system is\ntested."
+  },
+  {
+    "page_number": 5,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_05.png",
+    "text": "3. AI in Everyday Life\nYou may already use AI-powered features without noticing. AI can help people work with\ninformation, but it should support human judgement rather than replace it in every situation.\nEducation\nPersonalized practice\nHealthcare\nSupport for image analysis\nTransport\nRoute suggestions\nDaily life\nSearch and recommendations\nExamples of AI applications\nEducation: Learning tools can explain a topic in different ways, generate practice questions, or help\nstudents review their work.\nHealthcare: Carefully validated systems can assist trained professionals with tasks such as\nanalyzing medical images. They do not replace a clinician's judgement.\nTransport: Navigation tools can estimate routes and suggest alternatives using traffic information.\nDaily life: Search engines, spam filters, translation tools, and recommendation systems use\nAI-related techniques."
+  },
+  {
+    "page_number": 6,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_06.png",
+    "text": "4. Benefits and Limitations\nPotential benefits\n- Can process large amounts of information quickly.\n- Can automate repetitive tasks.\n- Can help people discover patterns and generate ideas.\n- Can make digital tools more accessible through translation, speech, and text assistance.\nImportant limitations\n- AI can produce incorrect or made-up information.\n- Results can reflect bias in the data or design.\n- Some systems do not explain clearly how they reached an answer.\n- Private or sensitive information should not be shared carelessly.\n- High-stakes decisions need appropriate human oversight.\nA useful habit: verify important claims with reliable sources, especially for health, safety, money, and\nschool assignments.\n5. Using AI Responsibly\nUse AI as a helper, not as an unquestioned authority. Give clear instructions, check the output,\nprotect personal information, and be honest when AI assistance is used in school or work. If an\nanswer matters, look for evidence beyond the AI response.\nTry this: Ask an AI tool to explain a science concept in simple language. Then compare its\nexplanation with your textbook and write down one point that matches and one point you want to\nverify."
+  },
+  {
+    "page_number": 7,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_07.png",
+    "text": "6. Quick Revision\nArtificial Intelligence: A field that creates computer systems for tasks such as language,\nrecognition, prediction, and decision support.\nMachine Learning: An AI approach in which a model learns patterns from examples.\nModel: The learned system that takes input and produces an output.\nTraining data: Examples used to teach or adjust a model.\nPrediction: An output generated by a model for new input.\nCheck your understanding\n1. What does AI stand for?\n2. How is machine learning different from writing every rule by hand?\n3. Name two everyday uses of AI.\n4. Why should important AI-generated information be checked?\n5. What does responsible use of AI involve?\nSuggested answers: 1. Artificial Intelligence. 2. It learns patterns from examples. 3. Examples\ninclude spam filtering and navigation. 4. AI can make mistakes or reflect bias. 5. Verify outputs,\nprotect privacy, and use human judgement.\nKeep learning: start with Python basics, then explore data, algorithms, and simple\nmachine-learning projects."
+  },
+  {
+    "page_number": 8,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_08.png",
+    "text": "Introduction to\nArtificial\nIntelligence\nSmarter Technology,\nA Brighter Future!\nWhat is Artificial Intelligence?\nArtificial Intelligence (AI) is the ability\nof machines to think, learn and make\ndecisions like humans.\nExamples:\nChatGPT answering your questions\n- Self-driving cars\n- Smart assistants (Siri, Alexa)\nWhy is AI Important?\nSaves\nTime\nImproves\nAccuracy\nHelps in\nInnovation\nAI is not just about machines,\nit's about creating a smarter world!\"\nSolves\nBig Problems"
+  },
+  {
+    "page_number": 9,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_09.png",
+    "text": "Artificial Intelligence: meaning, examples, and why it matters"
+  },
+  {
+    "page_number": 10,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_10.png",
+    "text": "What is\nMachine Learning?\nMachine Learning (ML) is a part of AI\nwhere computers learn from data and\nimprove their performance over time\nwithout being explicitly programmed.\nHow Does It Work?\n- >\nData\nFind\nPatterns\nExamples of ML:\nSpam Email Detection\n- Movie Recommendations\nHandwriting Recognition\nTypes of Machine Learning\nSupervised\nLearning\nLearn from\nlabeled data\nUnsupervised\nFind patterns\nin data\nMake\nPredictions\nReinforcemen\nLearn by\ntrial and error"
+  },
+  {
+    "page_number": 11,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_11.png",
+    "text": "Machine Learning: data, patterns, predictions, and learning types"
+  },
+  {
+    "page_number": 12,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_12.png",
+    "text": "What is\nDeep Learning?\nDeep Learning (DL) is a subset of\nMachine Learning that uses many\nlayers of neural networks to solve\ncomplex problems like image and\nspeech recognition.\nNeural Network Structure\nInput\nHidden\nLayer\nLayers\nOutput\nExamples of Deep Learning:\nFace Recognition\nVoice Assistants\nSelf-Driving Cars\nKey Takeaway:\nDeep Learning helps machines\nlearn complex tasks like humans!"
+  },
+  {
+    "page_number": 13,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_13.png",
+    "text": "Deep Learning: neural networks and examples"
+  },
+  {
+    "page_number": 14,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_14.png",
+    "text": "Applications of\nAI & ML\nAI and ML are used in many fields:\nHealthcare\n(Disease Detection)\nFinance\n(Fraud Detection)\nEducation\n(Personalized\nLearning)\nE-commerce\n(Product Suggestions)\nEntertainment\n(Netflix\nRecommendations)\nAgriculture\n(Crop Monitoring)\nSmart Homes\n(Smart Devices)\nFrom healthcare to entertainment,\nAI: .\nsunbaual\nApplications of AI and Machine Learning across different fields"
+  },
+  {
+    "page_number": 15,
+    "source": "ai_ml_pdf_with_five_infographic_images.pdf",
+    "image_path": "/Users/manikeskumar/Desktop/Gen_ai/image_rag/data/page_images/page_15.png",
+    "text": "The Future of AI\nAI is going to make our lives easier, safer,\nand more efficient. From self-driving cars\nto personalized healthcare, the possibilities\nare endless!\n'AI won't replace humans,\nbut humans who use AI\nwill replace those who don't.\"\nQuick Revision\nAI: Smart machines\nML: Learn from data\nDL: Many layers\nKey Steps: Data -> Train -> Predict\nUsed in Healthcare, Finance, and more!\nThe future of AI, quick revision, and practice questions\nTry Yourself!\n1. What is the difference\nbetween AI and ML?\n2. Give one example of Deel\nLearning.\n3. How does ML help in daily life"
+  }
+]

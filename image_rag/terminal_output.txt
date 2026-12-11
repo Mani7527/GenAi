@@ -1,0 +1,107 @@
+
+========================================================================
+STEP 1: LOAD & EXTRACT (Image -> Text via OCR, keeping page numbers)
+========================================================================
+PDF: ai_ml_pdf_with_five_infographic_images.pdf
+Pages rendered & OCR'd: 15 (engine: apple_vision)
+Total raw OCR characters: 10031
+  Page 02 (2047 chars): Al & Machine Learning — Visual Guide Introduction to Artificial Intelligence Al, ML, and the Future of Technology AI 1. What is Ar...
+  Page 08 (501 chars): Al & ML Infographic 1 of 5 Introduction to Artificial Intelligence Smarter Technology, A Brighter Future! 1/5 What is Artificial I...
+  Page 10 (505 chars): Al & ML Infographic 2 of 5 What is Machine Learning? Machine Learning (ML) is a part of Al where computers learn from data and imp...
+  Page 12 (424 chars): Al & ML Infographic 3 of 5 What is Deep Learning? Deep Learning (DL) is a subset of Machine Learning that uses many layers of neur...
+
+========================================================================
+STEP 2: CLEAN (Whitespace, Headers/Footers, Page Numbers, Duplicates, Normalization)
+========================================================================
+Raw characters: 10031 -> Cleaned characters: 9472
+Headers/footers removed: 14
+Page numbers removed:    9
+Duplicate lines removed: 10
+Sample cleaned Page 10:
+What is
+Machine Learning?
+Machine Learning (ML) is a part of AI
+where computers learn from data and
+improve their performance over time
+without being explicitly programmed.
+How Does It Work?
+- >
+Data
+Find
+Patterns
+Examples of ML:
+Spam Email Detection
+- Movie R...
+
+========================================================================
+STEP 3: CHUNK (Semantic Chunking via SBERT cosine similarity)
+========================================================================
+Semantic chunks created: 24 (avg length: 394.3 chars)
+  p01_c01 [Page 1, 318 chars]: DATA + LEARNING = AI INTRODUCTION TO ARTIFICIAL INTELLIGENCE A visual beginner's guide to how AI works, where ...
+  p02_c01 [Page 2, 587 chars]: AI & Machine Learning - Visual Guide Introduction to Artificial Intelligence AI, ML, and the Future of Technol...
+  p02_c02 [Page 2, 552 chars]: Applications of AI & ML AI and ML are used in many fields: Healthcare (Disease Detection) Finance (Fraud Detec...
+
+========================================================================
+STEP 4: EMBED (Sentence Transformers: all-MiniLM-L6-v2)
+========================================================================
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Vectors generated: 24 | Dimension: 384 | Mean L2 norm: 1.0000
+
+========================================================================
+STEP 5: VECTOR STORE (ChromaDB Persistent Store)
+========================================================================
+Required collection 'image_rag_required' stored 24 chunks at /Users/manikeskumar/Desktop/Gen_ai/image_rag/chroma_db
+Baseline collection 'image_rag_baseline' stored 29 fixed chunks for Step 8A comparison
+
+========================================================================
+STEP 6: RETRIEVE (Hybrid Search RAG: BM25 + Dense + RRF, Top K = 3)
+========================================================================
+Sample Query: What are the three types of Machine Learning shown in the infographic and how does each learn?
+  Rank 1 | p11_c01 | Page 11 | RRF=0.03279 (dense_rank=1, bm25_rank=1)
+    Snippet: Machine Learning: data, patterns, predictions, and learning types...
+  Rank 2 | p10_c01 | Page 10 | RRF=0.03200 (dense_rank=3, bm25_rank=2)
+    Snippet: What is Machine Learning? Machine Learning (ML) is a part of AI where computers learn from data and improve their performance over time with...
+  Rank 3 | p04_c01 | Page 4 | RRF=0.03084 (dense_rank=2, bm25_rank=8)
+    Snippet: 2. How Does Machine Learning Work? Machine learning is one approach used in AI. Instead of writing every possible rule by hand, developers p...
+
+========================================================================
+STEP 7: GENERATE ANSWER (LLM Grounded QA with Citations & Refusal)
+========================================================================
+LLM Model: gemini-3.5-flash-lite
+Question:  What are the three types of Machine Learning shown in the infographic and how does each learn?
+Answer:    Based on the provided document, the three types of Machine Learning and how each learns are:
+
+1. **Supervised Learning**: Learns from labeled data and makes predictions [Page 10].
+2. **Unsupervised Learning**: Finds patterns in data [Page 10].
+3. **Reinforcement Learning**: Learns by trial and error [Page 10].
+
+========================================================================
+STEP 8: EVALUATION (Naive Baseline A vs Required Hybrid RAG B, K = 3)
+========================================================================
+Golden test questions: 10 (7 answerable, 3 refusal)
+
+Comparison Summary (K = 3):
+  A_Naive_Dense_Baseline   | Hit@3=0.7143 | MRR=0.6429 | Correctness=0.7 | Faithfulness=0.9 | Refusal=1.0
+  B_Required_Hybrid_RAG    | Hit@3=1.0000 | MRR=0.8571 | Correctness=0.9 | Faithfulness=0.9 | Refusal=1.0
+
+Saved per-question results to: /Users/manikeskumar/Desktop/Gen_ai/image_rag/results.csv
+
+========================================================================
+DEMO: 3 Preset Questions
+========================================================================
+
+[Demo Q1] What are the three types of Machine Learning shown in the infographic and how does each learn?
+  Retrieved Pages: [11, 10, 4]
+  Answer: Based on the provided document, the three types of Machine Learning and how each learns are:
+
+1. **Supervised Learning**: Learn from labeled data [Page 10].
+2. **Unsupervised Learning**: Find patterns in data [Page 10].
+3. **Reinforcement Learning**: Learn by trial and error [Page 10].
+
+[Demo Q2] What three layers make up the Neural Network Structure in Deep Learning?
+  Retrieved Pages: [12, 2, 13]
+  Answer: The three layers that make up the Neural Network Structure are the Input Layer, Hidden Layer, and Output Layer [Page 12, Page 2].
+
+[Demo Q3] What is the monthly subscription price of ChatGPT Plus according to the document?
+  Retrieved Pages: [8, 2, 1]
+  Answer: I cannot answer this because the provided document does not contain information about this question.
