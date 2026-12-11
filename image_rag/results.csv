@@ -1,44 +1,40 @@
 pipeline,question_id,question,should_refuse,expected_page,retrieved_pages,hit_at_3,rr_at_3,answer_correctness,faithfulness,refusal_correct,latency_sec,answer
-A_Naive_Dense_Baseline,1,What are the three types of Machine Learning shown in the infographic and how does each learn?,False,10,"[3, 11, 4]",0.0,0.0,0,1,,9.676,I cannot answer this because the provided document does not contain information about this question.
-A_Naive_Dense_Baseline,2,"According to the infographics, what are the four reasons why AI is important?",False,8,"[9, 8, 6]",1.0,0.5,0,1,,5.393,I cannot answer this because the provided document does not contain information about this question.
-A_Naive_Dense_Baseline,3,What three layers make up the Neural Network Structure in Deep Learning?,False,12,"[12, 2, 13]",1.0,1.0,0,0,,9.715,I cannot answer this because the provided document does not contain information about this question.
-A_Naive_Dense_Baseline,4,"How are AI and ML used in Finance, Agriculture, and Entertainment according to the visual guide?",False,14,"[14, 15, 2]",1.0,1.0,1,1,,8.549,"According to the visual guide, AI and ML are used in:
+A_Naive_Dense_Baseline,1,What are the three types of Machine Learning shown in the infographic and how does each learn?,False,10,"[3, 11, 4]",0.0,0.0,1,1,,8.563,I cannot answer this because the provided document does not contain information about this question.
+A_Naive_Dense_Baseline,2,"According to the infographics, what are the four reasons why AI is important?",False,8,"[9, 8, 6]",1.0,0.5,0,0,,8.153,I cannot answer this because the provided document does not contain information about this question.
+A_Naive_Dense_Baseline,3,What three layers make up the Neural Network Structure in Deep Learning?,False,12,"[12, 2, 13]",1.0,1.0,1,1,,8.423,"Based on the provided document, the three layers that make up the Neural Network Structure are the Input, Hidden Layer Layers, and Output [Page 12]."
+A_Naive_Dense_Baseline,4,"How are AI and ML used in Finance, Agriculture, and Entertainment according to the visual guide?",False,14,"[14, 15, 2]",1.0,1.0,1,1,,8.804,"According to the visual guide, AI and ML are used in:
 - Finance: Fraud Detection [Page 14]
 - Agriculture: Crop Monitoring [Page 14]
 - Entertainment: Netflix Recommendations [Page 14]"
-A_Naive_Dense_Baseline,5,What quote about humans and AI appears in the Future of AI infographic?,False,15,"[8, 9, 2]",0.0,0.0,1,1,,17.249,I cannot answer this because the provided document does not contain information about this question.
-A_Naive_Dense_Baseline,6,What are the three steps of the simplified machine learning workflow and what does result quality depend on?,False,4,"[4, 4, 3]",1.0,1.0,1,1,,5.319,"The three steps of the simplified machine-learning workflow are:
-1. Collect examples: Gather relevant data, such as pictures, text, or past measurements [Page 4].
-2. Find patterns: A learning algorithm examines the examples and adjusts its model [Page 4].
-3. Make a prediction: The trained model processes new information and produces an output [Page 4].
+A_Naive_Dense_Baseline,5,What quote about humans and AI appears in the Future of AI infographic?,False,15,"[8, 9, 2]",0.0,0.0,1,1,,8.153,I cannot answer this because the provided document does not contain information about this question.
+A_Naive_Dense_Baseline,6,What are the three steps of the simplified machine learning workflow and what does result quality depend on?,False,4,"[4, 4, 3]",1.0,1.0,1,1,,8.73,"The three steps of the simplified machine-learning workflow are:
+1. **Step 1 - Collect examples:** Gather relevant data, such as pictures, text, or past measurements [Page 4].
+2. **Step 2 - Find patterns:** A learning algorithm examines the examples and adjusts its model [Page 4].
+3. **Step 3 - Make a prediction:** The trained model processes new information and produces an output [Page 4].
 
 The quality of the result depends on the data, the model, the task, and how carefully the system is tested [Page 4]."
-A_Naive_Dense_Baseline,7,For which four areas does the booklet say it is especially important to verify AI claims with reliable sources?,False,6,"[6, 9, 7]",1.0,1.0,1,1,,8.294,"Based on the provided document, it is especially important to verify important claims with reliable sources for the following four areas: health, safety, money, and school assignments [Page 6]."
-A_Naive_Dense_Baseline,8,What is the scaled dot-product self-attention formula in Transformers?,True,0,"[13, 9, 11]",,,1,1,1.0,4.63,I cannot answer this because the provided document does not contain information about this question.
-A_Naive_Dense_Baseline,9,What is the monthly subscription price of ChatGPT Plus according to the document?,True,0,"[15, 1, 2]",,,1,1,1.0,3.993,I cannot answer this because the provided document does not contain information about this question.
-A_Naive_Dense_Baseline,10,Which Python version and GPU hardware are required to train neural networks according to this booklet?,True,0,"[2, 2, 9]",,,1,1,1.0,3.818,I cannot answer this because the provided document does not contain information about this question.
-B_Required_Hybrid_RAG,1,What are the three types of Machine Learning shown in the infographic and how does each learn?,False,10,"[11, 10, 4]",1.0,0.5,1,1,,8.903,"The three types of Machine Learning and how each learns are:
-* **Supervised Learning**: Learns from labeled data [Page 10].
-* **Unsupervised Learning**: Finds patterns in data [Page 10].
-* **Reinforcement Learning**: Learns by trial and error [Page 10]."
-B_Required_Hybrid_RAG,2,"According to the infographics, what are the four reasons why AI is important?",False,8,"[8, 6, 6]",1.0,1.0,0,0,,8.207,I cannot answer this because the provided document does not contain information about this question.
-B_Required_Hybrid_RAG,3,What three layers make up the Neural Network Structure in Deep Learning?,False,12,"[12, 2, 13]",1.0,1.0,1,1,,9.378,"Based on the provided document, the three layers that make up the Neural Network Structure are:
-1. Input [Page 12, Page 2]
-2. Hidden Layer (or Hidden) [Page 12, Page 2]
-3. Output [Page 12, Page 2]"
-B_Required_Hybrid_RAG,4,"How are AI and ML used in Finance, Agriculture, and Entertainment according to the visual guide?",False,14,"[14, 2, 2]",1.0,1.0,1,1,,7.977,"According to the provided document, AI and ML are used in the following fields:
-
-* **Finance:** Fraud Detection [Page 14, Page 2]
-* **Agriculture:** Crop Monitoring [Page 14, Page 2]
-* **Entertainment:** Netflix Recommendations [Page 14, Page 2]"
-B_Required_Hybrid_RAG,5,What quote about humans and AI appears in the Future of AI infographic?,False,15,"[8, 2, 15]",1.0,0.5,1,1,,7.874,"The quote that appears is: ""AI won't replace humans, but humans who use AI will replace those who don't."" [Page 2, Page 15]"
-B_Required_Hybrid_RAG,6,What are the three steps of the simplified machine learning workflow and what does result quality depend on?,False,4,"[4, 4, 10]",1.0,1.0,1,1,,11.943,"The three steps of the simplified machine learning workflow are:
-1. Collect examples: Gather relevant data, such as pictures, text, or past measurements [Page 4].
-2. Find patterns: A learning algorithm examines the examples and adjusts its model [Page 4].
-3. Make a prediction: The trained model processes new information and produces an output [Page 4].
+A_Naive_Dense_Baseline,7,For which four areas does the booklet say it is especially important to verify AI claims with reliable sources?,False,6,"[6, 9, 7]",1.0,1.0,1,1,,7.964,"Based on the provided document, it is especially important to verify important claims with reliable sources for the following four areas: health, safety, money, and school assignments [Page 6]."
+A_Naive_Dense_Baseline,8,What is the scaled dot-product self-attention formula in Transformers?,True,0,"[13, 9, 11]",,,1,1,1.0,4.529,I cannot answer this because the provided document does not contain information about this question.
+A_Naive_Dense_Baseline,9,What is the monthly subscription price of ChatGPT Plus according to the document?,True,0,"[15, 1, 2]",,,1,1,1.0,4.316,I cannot answer this because the provided document does not contain information about this question.
+A_Naive_Dense_Baseline,10,Which Python version and GPU hardware are required to train neural networks according to this booklet?,True,0,"[2, 2, 9]",,,1,1,1.0,4.066,I cannot answer this because the provided document does not contain information about this question.
+B_Required_Hybrid_RAG,1,What are the three types of Machine Learning shown in the infographic and how does each learn?,False,10,"[11, 10, 4]",1.0,0.5,1,1,,13.009,"The three types of Machine Learning and how each learns are:
+1. **Supervised Learning**: Learns from labeled data [Page 10].
+2. **Unsupervised Learning**: Finds patterns in data [Page 10].
+3. **Reinforcement Learning**: Learns by trial and error [Page 10]."
+B_Required_Hybrid_RAG,2,"According to the infographics, what are the four reasons why AI is important?",False,8,"[8, 6, 6]",1.0,1.0,0,1,,4.974,I cannot answer this because the provided document does not contain information about this question.
+B_Required_Hybrid_RAG,3,What three layers make up the Neural Network Structure in Deep Learning?,False,12,"[12, 2, 13]",1.0,1.0,1,1,,8.339,"The three layers that make up the Neural Network Structure are the Input Layer, Hidden Layer, and Output Layer [Page 12, Page 2]."
+B_Required_Hybrid_RAG,4,"How are AI and ML used in Finance, Agriculture, and Entertainment according to the visual guide?",False,14,"[14, 2, 2]",1.0,1.0,1,1,,8.704,"According to the visual guide, AI and ML are used in:
+- **Finance:** Fraud Detection [Page 14, Page 2]
+- **Agriculture:** Crop Monitoring [Page 14, Page 2]
+- **Entertainment:** Netflix Recommendations [Page 14, Page 2]"
+B_Required_Hybrid_RAG,5,What quote about humans and AI appears in the Future of AI infographic?,False,15,"[8, 2, 15]",1.0,0.5,1,1,,8.437,"""AI won't replace humans, but humans who use AI will replace those who don't."" [Page 2, 15]"
+B_Required_Hybrid_RAG,6,What are the three steps of the simplified machine learning workflow and what does result quality depend on?,False,4,"[4, 4, 10]",1.0,1.0,1,1,,8.45,"The three steps of the simplified machine learning workflow are:
+1. Step 1 - Collect examples: Gather relevant data, such as pictures, text, or past measurements [Page 4].
+2. Step 2 - Find patterns: A learning algorithm examines the examples and adjusts its model [Page 4].
+3. Step 3 - Make a prediction: The trained model processes new information and produces an output [Page 4].
 
 The quality of the result depends on the data, the model, the task, and how carefully the system is tested [Page 4]."
-B_Required_Hybrid_RAG,7,For which four areas does the booklet say it is especially important to verify AI claims with reliable sources?,False,6,"[6, 7, 7]",1.0,1.0,1,1,,5.307,"Based on the provided document, it is especially important to verify important claims with reliable sources for the following four areas: health, safety, money, and school assignments [Page 6]."
-B_Required_Hybrid_RAG,8,What is the scaled dot-product self-attention formula in Transformers?,True,0,"[12, 2, 14]",,,1,1,1.0,3.746,I cannot answer this because the provided document does not contain information about this question.
-B_Required_Hybrid_RAG,9,What is the monthly subscription price of ChatGPT Plus according to the document?,True,0,"[8, 2, 1]",,,1,1,1.0,5.332,I cannot answer this because the provided document does not contain information about this question.
-B_Required_Hybrid_RAG,10,Which Python version and GPU hardware are required to train neural networks according to this booklet?,True,0,"[7, 13, 2]",,,1,1,1.0,3.213,I cannot answer this because the provided document does not contain information about this question.
+B_Required_Hybrid_RAG,7,For which four areas does the booklet say it is especially important to verify AI claims with reliable sources?,False,6,"[6, 7, 7]",1.0,1.0,1,1,,8.006,"Based on the provided document, it is especially important to verify important claims with reliable sources for the following four areas: health, safety, money, and school assignments [Page 6]."
+B_Required_Hybrid_RAG,8,What is the scaled dot-product self-attention formula in Transformers?,True,0,"[12, 2, 14]",,,1,1,1.0,4.62,I cannot answer this because the provided document does not contain information about this question.
+B_Required_Hybrid_RAG,9,What is the monthly subscription price of ChatGPT Plus according to the document?,True,0,"[8, 2, 1]",,,1,1,1.0,4.035,I cannot answer this because the provided document does not contain information about this question.
+B_Required_Hybrid_RAG,10,Which Python version and GPU hardware are required to train neural networks according to this booklet?,True,0,"[7, 13, 2]",,,1,1,1.0,4.117,I cannot answer this because the provided document does not contain information about this question.

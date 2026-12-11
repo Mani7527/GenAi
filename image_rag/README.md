@@ -64,7 +64,7 @@ Query an already-indexed database interactively:
 
 | Pipeline | Hit Rate @ 3 | MRR | Answer Correctness | Faithfulness | Refusal Rate |
 | --- | --- | --- | --- | --- | --- |
-| `A_Naive_Dense_Baseline` | `0.7143` | `0.6429` | `0.7000` | `0.9000` | `1.0000` |
-| `B_Required_Hybrid_RAG` | `1.0000` | `0.8571` | `0.9000` | `0.9000` | `1.0000` |
+| `A_Naive_Dense_Baseline` | `0.7143` | `0.6429` | `0.9000` | `0.9000` | `1.0000` |
+| `B_Required_Hybrid_RAG` | `1.0000` | `0.8571` | `0.9000` | `1.0000` | `1.0000` |
 
 

@@ -1,12 +1,13 @@
-"""End-to-end runner for the RAG Assignment · Image-to-Text Pipeline (Steps 1-8 + Demo)."""
+"""End-to-end runner for the RAG Assignment · Image-to-Text Pipeline (Steps 0-8)."""
 
 from __future__ import annotations
 
 import argparse
-import os
-import sys
 from contextlib import redirect_stdout
+from datetime import datetime
 from io import StringIO
+import sys
+import time
 
 from src.config import (
     BASELINE_CHROMA_DIR,
@@ -67,12 +68,24 @@ def print_block(title: str) -> None:
     print(f"\n{bar}\n{title}\n{bar}")
 
 
-def run_pipeline(run_llm: bool = True, run_demo: bool = True, interactive: bool = False) -> None:
-    """Run all 8 assignment steps from a fresh start and capture terminal_output.txt."""
+def run_pipeline(run_llm: bool = True, interactive: bool = False) -> None:
+    """Run all assignment steps (0-8) from a fresh start and capture terminal_output.txt."""
+    run_start = time.perf_counter()
     log_buffer = StringIO()
     tee = TeeStream(sys.stdout, log_buffer)
 
     with redirect_stdout(tee):
+        # STEP 0: Run Info
+        print_block("STEP 0: RUN INFO")
+        print(f"Timestamp:        {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+        print(f"Input PDF:        {PDF_PATH.name}")
+        print(f"OCR Engine:       {OCR_ENGINE} (DPI={RENDER_DPI})")
+        print(f"Embedding Model:  {EMBED_MODEL_NAME}")
+        print(f"Vector Store:     ChromaDB ({CHROMA_DIR.name})")
+        print(f"Retriever:        Hybrid Search (BM25 + Dense + RRF k={RRF_K}, Top K={TOP_K})")
+        print(f"LLM Model:        {LLM_MODEL_NAME}")
+        print(f"Golden Test Set:  {GOLDEN_TEST_CSV.name}")
+
         # STEP 1: Load & Extract (OCR)
         print_block("STEP 1: LOAD & EXTRACT (Image -> Text via OCR, keeping page numbers)")
         ocr_pages = load_and_extract(
@@ -130,7 +143,6 @@ def run_pipeline(run_llm: bool = True, run_demo: bool = True, interactive: bool 
         )
         print(f"Required collection '{req_store_stats['collection_name']}' stored {req_store_stats['count']} chunks at {req_store_stats['chroma_dir']}")
 
-        # Also index Naive Baseline (fixed-character chunks) for Step 8A comparison
         baseline_chunks = fixed_chunk_pages(cleaned_pages, chunk_size=500, overlap=50)
         baseline_embeddings, _ = embed_chunks(baseline_chunks, embed_model)
         base_collection, base_store_stats = build_vector_store(
@@ -147,15 +159,17 @@ def run_pipeline(run_llm: bool = True, run_demo: bool = True, interactive: bool 
         hybrid_retriever = HybridRetriever(req_collection, embed_model, rrf_k=RRF_K)
         baseline_retriever = BaselineDenseRetriever(base_collection, embed_model)
 
-        sample_query = DEMO_QUESTIONS[0]
-        sample_hits = hybrid_retriever.retrieve(sample_query, top_k=TOP_K)
-        print(f"Sample Query: {sample_query}")
-        for rank, hit in enumerate(sample_hits, 1):
-            print(
-                f"  Rank {rank} | {hit['chunk_id']} | Page {hit['page_number']} | "
-                f"RRF={hit['rrf_score']:.5f} (dense_rank={hit['dense_rank']}, bm25_rank={hit['bm25_rank']})"
-            )
-            print(f"    Snippet: {hit['text'][:140]}...")
+        demo_retrievals = []
+        for idx, query in enumerate(DEMO_QUESTIONS, 1):
+            hits = hybrid_retriever.retrieve(query, top_k=TOP_K)
+            demo_retrievals.append((query, hits))
+            print(f"\n[Query {idx}] {query}")
+            for rank, hit in enumerate(hits, 1):
+                print(
+                    f"  Rank {rank} | {hit['chunk_id']} | Page {hit['page_number']} | "
+                    f"RRF={hit['rrf_score']:.5f} (dense_rank={hit['dense_rank']}, bm25_rank={hit['bm25_rank']})"
+                )
+                print(f"    Snippet: {hit['text'][:125]}...")
 
         # STEP 7: Generate Answer (LLM with citations & refusal)
         print_block("STEP 7: GENERATE ANSWER (LLM Grounded QA with Citations & Refusal)")
@@ -163,12 +177,13 @@ def run_pipeline(run_llm: bool = True, run_demo: bool = True, interactive: bool 
         if run_llm:
             try:
                 client = get_gemini_client()
-                sample_answer = generate_answer(
-                    sample_query, sample_hits, client=client, model_name=LLM_MODEL_NAME
-                )
                 print(f"LLM Model: {LLM_MODEL_NAME}")
-                print(f"Question:  {sample_query}")
-                print(f"Answer:    {sample_answer}")
+                for idx, (query, hits) in enumerate(demo_retrievals, 1):
+                    ans = generate_answer(query, hits, client=client, model_name=LLM_MODEL_NAME)
+                    pages = [h["page_number"] for h in hits]
+                    print(f"\n[Demo Q{idx}] {query}")
+                    print(f"  Retrieved Pages: {pages}")
+                    print(f"  Answer: {ans}")
             except RuntimeError as exc:
                 print(f"[INFO] {exc}")
                 print("Continuing with retrieval-only evaluation (Hit Rate @ 3 and MRR).")
@@ -187,25 +202,20 @@ def run_pipeline(run_llm: bool = True, run_demo: bool = True, interactive: bool 
         all_eval_rows = base_rows + req_rows
         save_results_csv(all_eval_rows, RESULTS_CSV)
 
-        print(f"Golden test questions: {len(golden_rows)} (7 answerable, 3 refusal)")
-        print("\nComparison Summary (K = 3):")
+        print(f"Golden test questions: {len(golden_rows)} (7 answerable, 3 refusal)\n")
+        print(f"{'Pipeline':<24} | {'Hit@3':>7} | {'MRR':>7} | {'Correct':>7} | {'Faithful':>8} | {'Refusal':>7}")
+        print("-" * 74)
         for s in (base_summary, req_summary):
+            corr = f"{s['answer_correctness']:.4f}" if s["answer_correctness"] is not None else "N/A"
+            faith = f"{s['faithfulness']:.4f}" if s["faithfulness"] is not None else "N/A"
+            ref = f"{s['refusal_rate']:.4f}" if s["refusal_rate"] is not None else "N/A"
             print(
-                f"  {s['pipeline']:24s} | Hit@3={s['hit_rate_at_3']:.4f} | MRR={s['mrr']:.4f} | "
-                f"Correctness={s['answer_correctness']} | Faithfulness={s['faithfulness']} | Refusal={s['refusal_rate']}"
+                f"{s['pipeline']:<24} | {s['hit_rate_at_3']:>7.4f} | {s['mrr']:>7.4f} | "
+                f"{corr:>7} | {faith:>8} | {ref:>7}"
             )
         print(f"\nSaved per-question results to: {RESULTS_CSV}")
-
-        # Demo section
-        if run_demo and client is not None:
-            print_block("DEMO: 3 Preset Questions")
-            for idx, q in enumerate(DEMO_QUESTIONS, 1):
-                hits = hybrid_retriever.retrieve(q, top_k=TOP_K)
-                ans = generate_answer(q, hits, client=client, model_name=LLM_MODEL_NAME)
-                pages = [h["page_number"] for h in hits]
-                print(f"\n[Demo Q{idx}] {q}")
-                print(f"  Retrieved Pages: {pages}")
-                print(f"  Answer: {ans}")
+        total_elapsed = round(time.perf_counter() - run_start, 2)
+        print(f"\nRUN COMPLETE (total time: {total_elapsed}s)")
 
     TERMINAL_OUTPUT_TXT.write_text(log_buffer.getvalue(), encoding="utf-8")
     print(f"\nSaved full step-by-step terminal log to: {TERMINAL_OUTPUT_TXT}")
@@ -229,11 +239,11 @@ def run_pipeline(run_llm: bool = True, run_demo: bool = True, interactive: bool 
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Image-to-Text RAG Pipeline (Steps 1-8)")
+    parser = argparse.ArgumentParser(description="Image-to-Text RAG Pipeline (Steps 0-8)")
     parser.add_argument(
         "--skip-llm",
         action="store_true",
-        help="Run Steps 1-6 and retrieval evaluation without calling Gemini LLM.",
+        help="Run Steps 0-6 and retrieval evaluation without calling Gemini LLM.",
     )
     parser.add_argument(
         "--interactive",
